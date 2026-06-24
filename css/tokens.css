@@ -1,0 +1,35 @@
+/* Generated from Figma file "Phuonglam" (pQ9uqYrI6YZyKFdWLBieiZ) design tokens */
+:root {
+  --color-background-surface: #F3F1ED;
+  --color-background-white: #FFFFFF;
+  --color-background-offwhite: #FAFAFA;
+  --color-background-light: #F6F6F6;
+  --color-text-primary: #353535;
+  --color-text-label: #484848;
+  --color-text-secondary: #646464;
+  --color-text-muted: #949494;
+  --color-text-body: #141434;
+  --color-text-subtle: #667085;
+  --color-text-white: #FFFFFF;
+  --color-text-black: #000000;
+  --color-accent-green: #BFE560;
+  --color-accent-purple: #9747FF;
+  --color-accent-blue: #2196F3;
+  --color-accent-amber: #F8B20E;
+  --color-brand-navy: #0C233F;
+  --color-brand-navy-alt: #141434;
+  --color-status-error: #D00C04;
+  --color-status-success: #388E3C;
+  --color-border-default: #EAEAEA;
+  --color-border-subtle: #EFF0F6;
+  --color-border-medium: #CDD2DA;
+  --color-border-strong: #565656;
+  --color-project-purple: #8E489B;
+  --color-project-cyan: #00B0D5;
+  --color-project-pink: #E51875;
+
+  --font-family: 'General Sans', 'Helvetica Neue', Arial, sans-serif;
+
+  --container-max: 1240px;
+  --page-max: 1440px;
+}
